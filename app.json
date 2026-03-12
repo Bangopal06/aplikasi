@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Al-Iman Kebumen",
+    "slug": "al-iman-kebumen-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.alimankebumen.app"
+    },
+    "android": {
+      "package": "com.alimankebumen.app"
+    }
+  }
+}

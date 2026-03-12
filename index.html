@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Iman Kebumen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Welcome Screen -->
+    <div id="welcomeScreen" class="screen active">
+        <div class="welcome-overlay">
+            <h1 class="welcome-title">WELCOME</h1>
+            
+            <div class="logo-container">
+                <img src="src/assets/logo.png" alt="Logo" class="logo" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22%3E%3Crect fill=%22%230B5F6E%22 width=%22200%22 height=%22200%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2220%22 fill=%22white%22 text-anchor=%22middle%22 dy=%22.3em%22%3ELogo%3C/text%3E%3C/svg%3E'">
+            </div>
+            
+            <h2 class="school-name">Al-Iman Kebumen</h2>
+            
+            <button class="btn-login" onclick="showLogin()">Login User</button>
+        </div>
+    </div>
+
+    <!-- Login Screen -->
+    <div id="loginScreen" class="screen">
+        <div class="login-overlay">
+            <div class="login-content">
+                <div class="logo-container-small">
+                    <img src="src/assets/logo.png" alt="Logo" class="logo-small" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22%3E%3Crect fill=%22%230B5F6E%22 width=%22120%22 height=%22120%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2216%22 fill=%22white%22 text-anchor=%22middle%22 dy=%22.3em%22%3ELogo%3C/text%3E%3C/svg%3E'">
+                </div>
+                
+                <h2 class="login-title">Login User</h2>
+                
+                <form class="login-form" onsubmit="handleLogin(event)">
+                    <input type="email" class="input-field" placeholder="Email address" required>
+                    <input type="password" class="input-field" placeholder="Password" required>
+                    
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                    
+                    <button type="submit" class="btn-submit">Login User</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Home Screen -->
+    <div id="homeScreen" class="screen">
+        <!-- Header -->
+        <div class="header">
+            <h1 class="header-title">AL-IMAN KEBUMEN</h1>
+            <div class="profile-icon">👤</div>
+        </div>
+
+        <!-- User Info -->
+        <div class="user-info">
+            <div class="user-nis">234567</div>
+            <div class="user-name">Akbar Risky Pratama</div>
+        </div>
+
+        <!-- Content -->
+        <div class="home-content">
+            <div class="logo-container-home">
+                <img src="src/assets/logo.png" alt="Logo" class="logo-home" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22150%22 height=%22150%22%3E%3Crect fill=%22%230B5F6E%22 width=%22150%22 height=%22150%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2218%22 fill=%22white%22 text-anchor=%22middle%22 dy=%22.3em%22%3ELogo%3C/text%3E%3C/svg%3E'">
+            </div>
+
+            <!-- Menu Buttons -->
+            <div class="menu-section">
+                <button class="menu-btn green-btn" onclick="showScreen('tagihanScreen')">Tagihan</button>
+                <button class="menu-btn green-btn" onclick="alert('Uang Saku')">Uang Saku</button>
+                <button class="menu-btn green-btn" onclick="showScreen('historyScreen')">Histori Transaksi</button>
+                <button class="menu-btn green-btn" onclick="alert('Kesanggupan biaya')">Kesanggupan biaya</button>
+            </div>
+
+            <div class="menu-section">
+                <button class="menu-btn teal-btn" onclick="alert('Cara bayar spp')">Cara bayar spp</button>
+                <button class="menu-btn teal-btn" onclick="alert('Cara Bayar uang saku')">Cara Bayar uang saku</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tagihan Screen -->
+    <div id="tagihanScreen" class="screen">
+        <!-- Header -->
+        <div class="header">
+            <h1 class="header-title">AL-IMAN KEBUMEN</h1>
+            <div class="profile-icon">👤</div>
+        </div>
+
+        <!-- Content -->
+        <div class="tagihan-content">
+            <!-- Card Tagihan -->
+            <div class="tagihan-card">
+                <div class="tagihan-header">
+                    <h2>Tagihan Berjalan</h2>
+                </div>
+                
+                <div class="tagihan-body">
+                    <div class="tagihan-row">
+                        <div class="tagihan-label">NIS</div>
+                        <div class="tagihan-value">234567</div>
+                    </div>
+                    
+                    <div class="tagihan-row">
+                        <div class="tagihan-label">Nama</div>
+                        <div class="tagihan-value">Akbar Risky Pratama</div>
+                    </div>
+                    
+                    <div class="tagihan-row">
+                        <div class="tagihan-label">Periode Tagihan</div>
+                        <div class="tagihan-value">01 Nov 2025 s.d 30 Nov 2025</div>
+                    </div>
+                    
+                    <div class="tagihan-row">
+                        <div class="tagihan-label">Pendaftaran</div>
+                        <div class="tagihan-value">Rp <span class="amount">0</span></div>
+                    </div>
+                    
+                    <div class="tagihan-row">
+                        <div class="tagihan-label">Daftar Ulang</div>
+                        <div class="tagihan-value">Rp <span class="amount">0</span></div>
+                    </div>
+                    
+                    <div class="tagihan-row">
+                        <div class="tagihan-label">SPP</div>
+                        <div class="tagihan-value">Rp <span class="amount">800.000</span></div>
+                    </div>
+                    
+                    <div class="tagihan-row">
+                        <div class="tagihan-label">Status</div>
+                        <div class="tagihan-value status-belum">BELUM DIBAYAR</div>
+                    </div>
+                    
+                    <div class="tagihan-row total-row">
+                        <div class="tagihan-label">TOTAL</div>
+                        <div class="tagihan-value total-value">Rp 800.000,-</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Metode Pembayaran -->
+            <div class="payment-method">
+                <h3>Metode Pembayaran :</h3>
+                <div class="payment-option">
+                    <span>Transfer Bank - Bank Syariahindonesia (BSI)</span>
+                    <span class="arrow">›</span>
+                </div>
+            </div>
+
+            <!-- Tombol Bayar -->
+            <button class="btn-bayar" onclick="showScreen('paymentInstructionScreen')">BAYAR</button>
+
+            <!-- Tombol Kembali -->
+            <button class="btn-back" onclick="showScreen('homeScreen')">Kembali ke Home</button>
+        </div>
+    </div>
+
+    <!-- Payment Instruction Screen -->
+    <div id="paymentInstructionScreen" class="screen">
+        <!-- Header -->
+        <div class="header">
+            <h1 class="header-title">AL-IMAN KEBUMEN</h1>
+            <div class="profile-icon">👤</div>
+        </div>
+
+        <!-- Content -->
+        <div class="payment-instruction-content">
+            <!-- Payment Info -->
+            <div class="payment-info-box">
+                <div class="payment-info-row">
+                    <span class="payment-label">Total Pembayaran</span>
+                    <span class="payment-value">Rp 800.000</span>
+                </div>
+                <div class="payment-info-row">
+                    <span class="payment-label">Bayar Dalam</span>
+                    <span class="payment-value countdown">23 jam 57 menit 20 detik</span>
+                </div>
+            </div>
+
+            <!-- Bank Info Card -->
+            <div class="bank-info-card">
+                <div class="bank-header">
+                    <div class="bank-logo">BSI</div>
+                    <h3 class="bank-name">Bank Syariah Indonesia (BSI)</h3>
+                </div>
+
+                <div class="account-number-section">
+                    <div class="account-label">No. Rekening</div>
+                    <div class="account-number-box">
+                        <span class="account-number">9699 7617 8191 1788</span>
+                        <button class="copy-btn" onclick="copyAccountNumber()">Salin</button>
+                    </div>
+                </div>
+
+                <p class="info-text">
+                    <strong>Proses verifikasi kurang dari 10 menit setelah pembayaran selesai</strong>
+                </p>
+
+                <p class="info-text">
+                    Bayar pesanan ke virtual Account di atas sebelum membuat pesanan kembali dengan virtual account agar nomor tetap sama
+                </p>
+
+                <p class="info-text">
+                    Hanya menerima dari Bank Syariah Indonesia
+                </p>
+            </div>
+
+            <!-- Instructions Card -->
+            <div class="instructions-card">
+                <h3 class="instructions-title">Petunjuk Transfer Virtual Account BYOND by BSI</h3>
+
+                <div class="instruction-step">
+                    <div class="step-number">1</div>
+                    <div class="step-text">Masuk dan login <strong>BYOND by BSI</strong></div>
+                </div>
+
+                <div class="instruction-step">
+                    <div class="step-number">2</div>
+                    <div class="step-text">Pilih <strong>Bayar & Beli</strong></div>
+                </div>
+
+                <div class="instruction-step">
+                    <div class="step-number">3</div>
+                    <div class="step-text">Pilih <strong>Virtual Account</strong></div>
+                </div>
+
+                <div class="instruction-step">
+                    <div class="step-number">4</div>
+                    <div class="step-text">
+                        Masukan nomor Virtual Account <span class="highlight-blue">9699 7617 8191 1788</span>, dan klik lanjutkan
+                    </div>
+                </div>
+
+                <div class="instruction-step">
+                    <div class="step-number">5</div>
+                    <div class="step-text">
+                        Periksa informasi yang ditampilkan. Pastikan nama merchant adalah <strong>Al-iman Kebumen</strong>, username dantotal tagihan sudah benar. Jika sudah benar, klik <strong>Konfirmasi</strong>
+                    </div>
+                </div>
+
+                <div class="instruction-step">
+                    <div class="step-number">6</div>
+                    <div class="step-text">
+                        Masukan PIN dan tunggu transaksimu selesai diproses
+                    </div>
+                </div>
+            </div>
+
+            <!-- Button Oke -->
+            <button class="btn-oke" onclick="showScreen('homeScreen')">Oke</button>
+
+            <!-- Tombol Kembali -->
+            <button class="btn-back" onclick="showScreen('tagihanScreen')">Kembali</button>
+        </div>
+    </div>
+
+    <!-- History Transaksi Screen -->
+    <div id="historyScreen" class="screen">
+        <!-- Header -->
+        <div class="header">
+            <h1 class="header-title">AL-IMAN KEBUMEN</h1>
+            <div class="profile-icon">👤</div>
+        </div>
+
+        <!-- Content -->
+        <div class="history-content">
+            <h2 class="history-title">Riwayat Transaksi</h2>
+
+            <!-- Transaction Card 1 - Pending -->
+            <div class="transaction-card">
+                <h3 class="transaction-name">spp januari</h3>
+                <div class="transaction-divider"></div>
+                <div class="transaction-details">
+                    <div class="transaction-info">
+                        <div class="transaction-date">5 Januari 2026 • 08.15</div>
+                        <div class="transaction-method">VA / BSI</div>
+                    </div>
+                    <div class="transaction-right">
+                        <span class="status-badge status-pending">✓ PENDING</span>
+                        <div class="transaction-amount">RP 350.000</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transaction Card 2 - Lunas -->
+            <div class="transaction-card">
+                <h3 class="transaction-name">spp januari</h3>
+                <div class="transaction-divider"></div>
+                <div class="transaction-details">
+                    <div class="transaction-info">
+                        <div class="transaction-date">5 Januari 2026 • 08.15</div>
+                        <div class="transaction-method">VA / BSI</div>
+                    </div>
+                    <div class="transaction-right">
+                        <span class="status-badge status-lunas">✓ Lunas</span>
+                        <div class="transaction-amount">RP 350.000</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transaction Card 3 - Lunas -->
+            <div class="transaction-card">
+                <h3 class="transaction-name">spp januari</h3>
+                <div class="transaction-divider"></div>
+                <div class="transaction-details">
+                    <div class="transaction-info">
+                        <div class="transaction-date">5 Januari 2026 • 08.15</div>
+                        <div class="transaction-method">VA / BSI</div>
+                    </div>
+                    <div class="transaction-right">
+                        <span class="status-badge status-lunas">✓ Lunas</span>
+                        <div class="transaction-amount">RP 350.000</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transaction Card 4 - Gagal -->
+            <div class="transaction-card">
+                <h3 class="transaction-name">spp januari</h3>
+                <div class="transaction-divider"></div>
+                <div class="transaction-details">
+                    <div class="transaction-info">
+                        <div class="transaction-date">5 Januari 2026 • 08.15</div>
+                        <div class="transaction-method">VA / BSI</div>
+                    </div>
+                    <div class="transaction-right">
+                        <span class="status-badge status-gagal">✕ Gagal</span>
+                        <div class="transaction-amount">RP 350.000</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tombol Kembali -->
+            <button class="btn-back" onclick="showScreen('homeScreen')">Kembali ke Home</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
